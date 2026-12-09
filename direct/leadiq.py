@@ -1,5 +1,5 @@
 """
-LeadIQ demo using Scalekit Agent Auth.
+LeadIQ demo using Scalekit.
 
 LeadIQ uses API key authentication (BASIC). The API key is stored as
 `username` in the connection's static_auth credentials.
@@ -16,7 +16,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 scalekit = scalekit.client.ScalekitClient(
-    os.getenv("SCALEKIT_ENV_URL"),
+    os.getenv("SCALEKIT_ENVIRONMENT_URL"),
     os.getenv("SCALEKIT_CLIENT_ID"),
     os.getenv("SCALEKIT_CLIENT_SECRET"),
 )

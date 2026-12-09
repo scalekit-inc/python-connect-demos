@@ -6,12 +6,12 @@ from langchain.agents import AgentExecutor, create_openai_tools_agent
 from prompt import prompt
 from scalekit.v1.tools.tools_pb2 import Filter
 
-connect = scalekit_client.connect
+actions = scalekit_client.actions
 load_dotenv()
 identifier = "user_12345678"  # Replace with your identifier
 
 def authenticate_tool(connection_name,identifier):
-    link_response = connect.get_authorization_link(
+    link_response = actions.get_authorization_link(
         connection_name=connection_name,
         identifier=identifier,
     )
@@ -24,7 +24,7 @@ if __name__ == "__main__":
     authenticate_tool("gcal", identifier)
 
 
-    tools =  connect.langchain.get_tools(
+    tools =  actions.langchain.get_tools(
         identifier=identifier,
 
             providers = ["GOOGLECALENDAR"],

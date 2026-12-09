@@ -11,7 +11,7 @@ snowflake_identifier="new-snowflake-user-001"
 
 
 scalekit = scalekit.client.ScalekitClient(
-    os.getenv("SCALEKIT_ENV_URL"),
+    os.getenv("SCALEKIT_ENVIRONMENT_URL"),
     os.getenv("SCALEKIT_CLIENT_ID"),
     os.getenv("SCALEKIT_CLIENT_SECRET")
 )

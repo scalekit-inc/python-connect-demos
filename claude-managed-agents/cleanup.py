@@ -10,7 +10,7 @@ load_dotenv()
 
 anthropic_client = anthropic.Anthropic()
 sk_client = ScalekitClient(
-    env_url=os.environ["SCALEKIT_ENV_URL"],
+    env_url=os.environ["SCALEKIT_ENVIRONMENT_URL"],
     client_id=os.environ["SCALEKIT_CLIENT_ID"],
     client_secret=os.environ["SCALEKIT_CLIENT_SECRET"],
 )

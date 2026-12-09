@@ -16,6 +16,9 @@ Examples showing how to create and manage custom MCP providers with the Scalekit
 ### 1. Create and activate a virtual environment
 
 ```bash
+git clone https://github.com/scalekit-inc/python-connect-demos.git
+cd python-connect-demos
+cd custom-connectors
 python3 -m venv .venv
 source .venv/bin/activate
 ```
@@ -37,7 +40,7 @@ cp .env.example .env
 Open `.env` and set:
 
 ```
-SCALEKIT_ENV_URL=https://your-env.scalekit.cloud
+SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.cloud
 SCALEKIT_CLIENT_ID=skc_...
 SCALEKIT_CLIENT_SECRET=sks_...
 ```

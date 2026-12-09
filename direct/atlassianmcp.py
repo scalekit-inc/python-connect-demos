@@ -7,17 +7,17 @@ from dotenv import load_dotenv
 load_dotenv()
 
 scalekit = scalekit.client.ScalekitClient(
-    os.getenv("SCALEKIT_ENV_URL"),
+    os.getenv("SCALEKIT_ENVIRONMENT_URL"),
     os.getenv("SCALEKIT_CLIENT_ID"),
     os.getenv("SCALEKIT_CLIENT_SECRET"),
 )
-connect = scalekit.connect
+actions = scalekit.actions
 
 connection_name = "atlassianmcp"
 identifier = "your_atlassian_user"
 
 # Step 1 — authorize the connection
-link_response = connect.get_authorization_link(
+link_response = actions.get_authorization_link(
     connection_name=connection_name,
     identifier=identifier,
 )
@@ -30,7 +30,7 @@ input("Press Enter after authorizing...")
 # Most Atlassian Rovo MCP tools require a `cloudId` — the UUID that identifies
 # your Atlassian cloud site. Call this tool once and use the `id` field from
 # the response as the `cloudId` input in all subsequent tool calls.
-response = connect.execute_tool(
+response = actions.execute_tool(
     tool_name="atlassianmcp_getaccessibleatlassianresources",
     identifier=identifier,
     tool_input={},

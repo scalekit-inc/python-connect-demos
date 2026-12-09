@@ -30,9 +30,9 @@ import scalekit.client as scalekit_sdk
 
 load_dotenv()
 
-ENV_URL = os.getenv("SCALEKIT_ENV_URL")
-CLIENT_ID = os.getenv("SCALKIT_CLIENT_ID")
-CLIENT_SECRET = os.getenv("SCALKIT_CLIENT_SECRET")
+ENV_URL = os.getenv("SCALEKIT_ENVIRONMENT_URL")
+CLIENT_ID = os.getenv("SCALEKIT_CLIENT_ID")
+CLIENT_SECRET = os.getenv("SCALEKIT_CLIENT_SECRET")
 
 # Your Salesforce connection name from the Scalekit dashboard and your user ID
 CONNECTION_NAME = "salesforce-ubB7gpKc"

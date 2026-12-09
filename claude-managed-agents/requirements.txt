@@ -31,7 +31,7 @@ charset-normalizer==3.4.7
     # via requests
 click==8.4.1
     # via uvicorn
-cryptography==48.0.1
+cryptography==51.0.1
     # via
     #   -c (workspace)
     #   pyjwt
@@ -129,7 +129,7 @@ rpds-py==2026.5.1
     # via
     #   jsonschema
     #   referencing
-scalekit-sdk-python==2.16.0
+scalekit-sdk-python==2.26.0
     # via claude-managed-agents-demo (pyproject.toml)
 setuptools==82.0.1
     # via scalekit-sdk-python
@@ -167,6 +167,8 @@ typing-inspection==0.4.2
     #   mcp
     #   pydantic
 urllib3==2.7.0
-    # via requests
+    # via
+    #   requests
+    #   scalekit-sdk-python
 uvicorn==0.48.0
     # via mcp

@@ -13,7 +13,7 @@ identifier = "your-unique-user-id"
 scalekit = scalekit.client.ScalekitClient(
     client_id=os.getenv("SCALEKIT_CLIENT_ID"),
     client_secret=os.getenv("SCALEKIT_CLIENT_SECRET"),
-    env_url=os.getenv("SCALEKIT_ENV_URL"),
+    env_url=os.getenv("SCALEKIT_ENVIRONMENT_URL"),
 )
 actions = scalekit.actions
 
@@ -54,7 +54,7 @@ actions.update_connected_account(
     api_config=updated_api_config,
 )
 
-response = scalekit.connect.execute_tool(
+response = scalekit.actions.execute_tool(
     tool_name="salesforce_soql_execute",
     identifier=identifier,
     tool_input={
