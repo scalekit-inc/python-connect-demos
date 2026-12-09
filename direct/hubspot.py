@@ -17,20 +17,20 @@ def get_env_or_default(var, default):
     return default
 
 
-SCALEKIT_ENV_URL = get_env_or_default("SCALEKIT_ENV_URL", "")
+SCALEKIT_ENVIRONMENT_URL = get_env_or_default("SCALEKIT_ENVIRONMENT_URL", "")
 SCALEKIT_CLIENT_ID = get_env_or_default("SCALEKIT_CLIENT_ID", "")
 SCALEKIT_CLIENT_SECRET = get_env_or_default("SCALEKIT_CLIENT_SECRET", "")
 
 connection_name = "hubspot"
 identifier = "pranesh.r@scalekit.com"
 
-if not (SCALEKIT_ENV_URL and SCALEKIT_CLIENT_ID and SCALEKIT_CLIENT_SECRET):
+if not (SCALEKIT_ENVIRONMENT_URL and SCALEKIT_CLIENT_ID and SCALEKIT_CLIENT_SECRET):
     raise RuntimeError(
         "One or more required Scalekit credentials is missing. Please check your .env and environment variables."
     )
 
 scalekit = scalekit.client.ScalekitClient(
-    env_url=SCALEKIT_ENV_URL,
+    env_url=SCALEKIT_ENVIRONMENT_URL,
     client_id=SCALEKIT_CLIENT_ID,
     client_secret=SCALEKIT_CLIENT_SECRET,
 )

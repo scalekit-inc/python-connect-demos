@@ -13,13 +13,13 @@ identifier = "avinashk"
 scalekit = scalekit.client.ScalekitClient(
     client_id=os.getenv("SCALEKIT_CLIENT_ID"),
     client_secret=os.getenv("SCALEKIT_CLIENT_SECRET"),
-    env_url=os.getenv("SCALEKIT_ENV_URL"),
+    env_url=os.getenv("SCALEKIT_ENVIRONMENT_URL"),
 )
-connect = scalekit.connect
+actions = scalekit.actions
 
 
 
-connected_account = connect.get_or_create_connected_account(
+connected_account = actions.get_or_create_connected_account(
     connection_name=connection_name,
     identifier=identifier,
 )

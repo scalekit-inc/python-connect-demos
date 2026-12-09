@@ -1,12 +1,13 @@
 # ---- Scalekit SDK ----
-scalekit-sdk-python>=2.4.11
+scalekit-sdk-python>=2.26.0,<3
 
 # ---- LangChain Ecosystem (modular) ----
-langchain-core==0.3.75
-langchain-community==0.3.30
-langchain-openai==0.3.30
-langchain-mcp-adapters==0.1.9
-langgraph==0.6.5
+# 0.1.9 imported streamablehttp_client, removed in mcp 2.x. 0.3.2 caps mcp<2.
+langchain-core==1.9.2
+langchain-community==0.4.2
+langchain-openai==1.8.5
+langchain-mcp-adapters==0.3.2
+langgraph==1.3.0
 
 # ---- OpenAI + Tokenizer ----
 openai>=1.53.0

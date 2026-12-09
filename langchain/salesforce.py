@@ -4,7 +4,7 @@ import os
 from dotenv import load_dotenv
 from langchain.agents import create_openai_tools_agent, AgentExecutor
 from langchain_openai import ChatOpenAI
-from scalekit.connect.models.tool_mapping import ToolMapping
+from scalekit.actions.models.tool_mapping import ToolMapping
 
 from prompt import prompt
 
@@ -17,13 +17,13 @@ identifier = "default"
 scalekit = scalekit.client.ScalekitClient(
     client_id=os.getenv("SCALEKIT_CLIENT_ID"),
     client_secret=os.getenv("SCALEKIT_CLIENT_SECRET"),
-    env_url=os.getenv("SCALEKIT_ENV_URL"),
+    env_url=os.getenv("SCALEKIT_ENVIRONMENT_URL"),
 )
-connect = scalekit.connect
+actions = scalekit.actions
 
 
 
-link = connect.get_authorization_link(
+link = actions.get_authorization_link(
     connection_name=connection_name,
     identifier=identifier,
 )
@@ -31,14 +31,14 @@ link = connect.get_authorization_link(
 print("click on the link to authorize Salseforce", link.link)
 input("Press Enter after authorizing salesforce...")
 
-tools =  connect.langchain.get_tools(
+tools =  actions.langchain.get_tools(
     identifier=identifier,
     providers = ["SALESFORCE"],
     page_size=100,
 )
 
 # optionally create an MCP creation
-# mcp = connect.create_mcp(
+# mcp = actions.create_mcp(
 #     identifier=identifier,
 #     tool_mappings=[
 #         ToolMapping(

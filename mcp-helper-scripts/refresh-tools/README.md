@@ -15,7 +15,9 @@ built on [`scalekit-sdk-python`](https://pypi.org/project/scalekit-sdk-python/).
 Use a virtual environment and install the SDK:
 
 ```bash
-cd ~/Documents/repos/python-connect-demos/mcp-helper-scripts/refresh-tools
+git clone https://github.com/scalekit-inc/python-connect-demos.git
+cd python-connect-demos
+cd mcp-helper-scripts/refresh-tools
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -30,7 +32,7 @@ cp .env.example .env
 Edit `.env`:
 
 ```dotenv
-SCALEKIT_ENV_URL=https://your-auth-domain
+SCALEKIT_ENVIRONMENT_URL=https://your-auth-domain
 SCALEKIT_CLIENT_ID=skc_xxxxxx
 SCALEKIT_CLIENT_SECRET=xxxxxxxx
 CONNECTED_ACCOUNT_ID=ca_xxxxxx

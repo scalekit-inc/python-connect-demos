@@ -15,7 +15,7 @@ from scalekit.v1.connected_accounts.connected_accounts_pb2 import UpdateConnecte
 load_dotenv()
 
 # ── Configuration (from .env — see .env.example) ─────────────
-ENV_URL = os.getenv("SCALEKIT_ENV_URL")
+ENV_URL = os.getenv("SCALEKIT_ENVIRONMENT_URL")
 CLIENT_ID = os.getenv("SCALEKIT_CLIENT_ID")
 CLIENT_SECRET = os.getenv("SCALEKIT_CLIENT_SECRET")
 CA_ID = os.getenv("CONNECTED_ACCOUNT_ID")
@@ -25,7 +25,7 @@ def main() -> None:
     missing = [
         name
         for name, value in {
-            "SCALEKIT_ENV_URL": ENV_URL,
+            "SCALEKIT_ENVIRONMENT_URL": ENV_URL,
             "SCALEKIT_CLIENT_ID": CLIENT_ID,
             "SCALEKIT_CLIENT_SECRET": CLIENT_SECRET,
             "CONNECTED_ACCOUNT_ID": CA_ID,

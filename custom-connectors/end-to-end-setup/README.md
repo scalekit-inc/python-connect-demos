@@ -15,6 +15,11 @@ a single script.
 
 ## Setup
 
+```bash
+git clone https://github.com/scalekit-inc/python-connect-demos.git
+cd python-connect-demos
+```
+
 From the `custom-connectors/` root, activate the virtual environment and install dependencies:
 
 ```bash
@@ -25,7 +30,7 @@ uv sync --active
 Set the required environment variables in `../.env`:
 
 ```
-SCALEKIT_ENV_URL=https://your-env.scalekit.cloud
+SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.cloud
 SCALEKIT_CLIENT_ID=skc_...
 SCALEKIT_CLIENT_SECRET=sks_...
 ```

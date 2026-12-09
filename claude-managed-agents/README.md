@@ -43,7 +43,7 @@ cp .env.example .env
 
 | Variable | Where to find it |
 |---|---|
-| `SCALEKIT_ENV_URL` | Scalekit Dashboard → Settings |
+| `SCALEKIT_ENVIRONMENT_URL` | Scalekit Dashboard → Settings |
 | `SCALEKIT_CLIENT_ID` | Scalekit Dashboard → Settings |
 | `SCALEKIT_CLIENT_SECRET` | Scalekit Dashboard → Settings |
 | `ANTHROPIC_API_KEY` | [platform.claude.com](https://platform.claude.com/) |
@@ -56,6 +56,9 @@ cp .env.example .env
 ### 1. Set up the virtual environment
 
 ```bash
+git clone https://github.com/scalekit-inc/python-connect-demos.git
+cd python-connect-demos
+cd claude-managed-agents
 uv sync
 source .venv/bin/activate
 ```

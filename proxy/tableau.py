@@ -17,7 +17,7 @@ import scalekit.client as scalekit_sdk
 
 load_dotenv()
 
-ENV_URL = os.getenv("SCALEKIT_ENV_URL")
+ENV_URL = os.getenv("SCALEKIT_ENVIRONMENT_URL")
 CLIENT_ID = os.getenv("SCALEKIT_CLIENT_ID")
 CLIENT_SECRET = os.getenv("SCALEKIT_CLIENT_SECRET")
 

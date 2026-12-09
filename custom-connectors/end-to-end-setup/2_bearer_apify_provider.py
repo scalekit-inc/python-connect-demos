@@ -12,7 +12,7 @@ load_dotenv()
 
 # ── Configuration ─────────────────────────────────────────────────────────────
 
-ENV_URL = os.getenv("SCALEKIT_ENV_URL")
+ENV_URL = os.getenv("SCALEKIT_ENVIRONMENT_URL")
 CLIENT_ID = os.getenv("SCALEKIT_CLIENT_ID")
 CLIENT_SECRET = os.getenv("SCALEKIT_CLIENT_SECRET")
 APIFY_API_TOKEN = os.getenv("APIFY_API_TOKEN")
@@ -162,7 +162,7 @@ def cleanup(sc, connection_id, connection_name, provider_identifier):
     except Exception as e:
         print(f"  Failed to delete connected account: {e}")
 
-    # For connection update/delete refer to: https://docs.scalekit.com/sdks/python/reference
+    # For connection update/delete refer to: https://docs.scalekit.com/saaskit/sdks/python/
     print("  Deleting app connection...")
     try:
         sc.connection.core_client.grpc_exec(

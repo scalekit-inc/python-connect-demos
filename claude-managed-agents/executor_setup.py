@@ -11,7 +11,7 @@ load_dotenv()
 os.makedirs("datastore", exist_ok=True)
 
 sk_client = ScalekitClient(
-    env_url=os.environ["SCALEKIT_ENV_URL"],
+    env_url=os.environ["SCALEKIT_ENVIRONMENT_URL"],
     client_id=os.environ["SCALEKIT_CLIENT_ID"],
     client_secret=os.environ["SCALEKIT_CLIENT_SECRET"],
 )

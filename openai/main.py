@@ -10,9 +10,9 @@ import tool
 # Load environment variables from .env file
 load_dotenv()
 sk = scalekit.client.ScalekitClient(
-    client_id=os.getenv("SCALKIT_CLIENT_ID"),
-    client_secret=os.getenv("SCALKIT_CLIENT_SECRET"),
-    env_url="https://kindle-dev.scalekit.cloud",
+    client_id=os.getenv("SCALEKIT_CLIENT_ID"),
+    client_secret=os.getenv("SCALEKIT_CLIENT_SECRET"),
+    env_url=os.getenv("SCALEKIT_ENVIRONMENT_URL"),
 )
 client = OpenAI()
 
@@ -35,7 +35,7 @@ response = client.responses.create(
 
 
 # Handle tool calls and get responses
-tool_response = sk.connect.handle_tool_calls(
+tool_response = sk.actions.handle_tool_calls(
    input_messages=input_messages,
    openai_response=response,
    identifier = "avinash.kamath@scalekit.com"
@@ -50,7 +50,7 @@ response = client.responses.create(
     parallel_tool_calls=False
 )
 
-tool_response = sk.connect.handle_tool_calls(
+tool_response = sk.actions.handle_tool_calls(
     input_messages = [],
     openai_response=response,
     identifier = "avinash.kamath@scalekit.com"

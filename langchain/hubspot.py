@@ -16,13 +16,13 @@ identifier = "avinash"
 scalekit = scalekit.client.ScalekitClient(
     client_id=os.getenv("SCALEKIT_CLIENT_ID"),
     client_secret=os.getenv("SCALEKIT_CLIENT_SECRET"),
-    env_url=os.getenv("SCALEKIT_ENV_URL"),
+    env_url=os.getenv("SCALEKIT_ENVIRONMENT_URL"),
 )
-connect = scalekit.connect
+actions = scalekit.actions
 
 
 
-link = connect.get_authorization_link(
+link = actions.get_authorization_link(
     connection_name=connection_name,
     identifier=identifier,
 )
@@ -30,7 +30,7 @@ link = connect.get_authorization_link(
 print("click on the link to authorize hubspot", link.link)
 input("Press Enter after authorizing hubspot...")
 
-tools =  connect.langchain.get_tools(
+tools =  actions.langchain.get_tools(
     identifier=identifier,
     providers = ["HUBSPOT"],
 )
