@@ -8,9 +8,9 @@ load_dotenv()
 
 
 
-ENV_URL = os.getenv("ENV_URL")
-CLIENT_ID = os.getenv("CLIENT_ID")
-CLIENT_SECRET = os.getenv("CLIENT_SECRET")
+ENV_URL = os.getenv("SCALEKIT_ENVIRONMENT_URL")
+CLIENT_ID = os.getenv("SCALEKIT_CLIENT_ID")
+CLIENT_SECRET = os.getenv("SCALEKIT_CLIENT_SECRET")
 
 # your google drive connection name from scalekit and your user identifier
 CONNECTION_NAME = "<YOUR_CONNECTION_NAME>"
